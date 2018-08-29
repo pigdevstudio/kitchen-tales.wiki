@@ -1,1 +1,1 @@
-Kitchen Tales is a MIT game created by [Pigdev Studio](https://pigdev.itch.io/) consider supporting it on [Patreon](https://www.patreon.com/pigdev) and on [Bountysource](https://salt.bountysource.com/teams/pigdevstudio)
+Kitchen Tales is a MIT game created by [Pigdev Studio](https://pigdev.itch.io/) consider supporting it on [Patreon](https://www.patreon.com/pigdev) or [Bountysource](https://salt.bountysource.com/teams/pigdevstudio) :pig: 
