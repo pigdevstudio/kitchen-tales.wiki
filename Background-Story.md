@@ -6,7 +6,7 @@
 
 **Buccerino Suinardo**, son of Gnocchino, states that they won't pay nothing to GAFI and proposes that Pasta Maialo changes its location to a place where they can be free to cook and eat without thirdparties interfere.
 
-The Suinardo family is shaken up, without directions of what to do, they don't have enough resources to neither pay GAFI nor to reopen Pasta Maialo somewhere else. It is then that eight individuals appear. They talk about an underground market that promotes an arena which cooks fight genetic modified vegetables and other ingredients to test how they behave in the gastronomy world. And as they fight said ingredients they are rewarded with big budgets.
+The Suinardo family is shaken up, without directions of what to do, they don't have enough resources to neither pay GAFI nor to reopen Pasta Maialo somewhere else. It is then that eight individuals appear. They talk about an underground market that promotes an arena which cooks fight genetic modified ingredients to test how they behave in the gastronomy world. And as they fight said ingredients they are rewarded with big budgets.
 
 Buccerino then realizes that due to the amount needed to reopen Pasta Maialo he will need to fight the ultimate tier of the arena. The eight individuals then say that at the level Buccerino is, an amateur chef assistant, would never ever be able to take such challenge.
 
