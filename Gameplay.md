@@ -1,6 +1,8 @@
 # Gameplay Concept
 
-The core gameplay of the game consists of defeating the enemies to collect ingredients and make the recipes needed to master the **Big Eight**. These recipes are given by a Master Chef in one of the Big Eight cuisines, as the player gather the ingredients the Chef will allow him to enter in his kitchen, and challenge him for a fight. After the fight the Chef explains the recipe and challenge the player for a Kitchen Battle, where the two of them try to cook the recipe and if the player achieve a **Grade A** dish, the Chef grades the player in this cuisine, giving a culinary utensil as a reward for the player. This utensil then becomes available for the player to use freely in his journey.
+The core gameplay of the game consists of defeating the enemies to collect ingredients and make the recipes needed to master the **Big Eight**. Each boss asks for a given set of ingredients that they need to teach the player a given recipe. 
+
+When the player collects the needed ingredients is time for the preparation of the recipe, as such the player can enter in the Chef Kitchen (boss pit) where the boss will teach how to prepare the dish. As the bosses cook, they enter into a frenzy, creating a hostile environment, and the player has to survive and help the Chef until the dish is served, being ranked in the process.
 
 ## The movement
 
@@ -14,3 +16,11 @@ The core of such movement is to offer a fluid and accurate movement to the playe
 
 - Dash (and air dash)
 - Wall slide (and wall jump)
+
+## Combat
+
+Kitchen Tales combat relies on the concept of micro combos and special actions, which means that depending on the combination of inputs the actor can perform different and more complex actions, e.g. pressing :arrow_up: :arrow_right: :fist_oncoming: can perform a special action instead of just making a normal :fist_oncoming: 
+
+The combat system also uses the concept of attack modifiers, which means that in different states the character perform different actions for the same inputs. E.g. in air attack, dash attack, etc...
+
+The major idea is that the player can use any sort of actions to create complex and dynamic combats, while each individual set of actions, which will depend on which **cuisine** the player is currently on, has simple attack modifiers and special actions, when they are are available the gameplay becomes more complex, as the player can change between each style in the middle of the combat with no restrictions.
