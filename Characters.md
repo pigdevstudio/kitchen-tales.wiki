@@ -12,7 +12,7 @@ A mexican vulpis addicted to peppers and tequila.
 
 ## Kebab Al-Qamel :horse: 
 
-An arabian sheikh horse owner of a kebab restaurant.
+An arabian sheikh camel owner of a kebab restaurant.
 
 ## Formage Mouris :mouse: 
 
