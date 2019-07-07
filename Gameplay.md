@@ -23,4 +23,4 @@ Kitchen Tales combat relies on the concept of micro combos and special actions, 
 
 The combat system also uses the concept of attack modifiers, which means that in different states the character perform different actions for the same inputs. E.g. in air attack, dash attack, etc...
 
-The major idea is that the player can use any sort of actions to create complex and dynamic combats, while each individual set of actions, which will depend on which **cuisine** the player is currently on, has simple attack modifiers and special actions, when they are are available the gameplay becomes more complex, as the player can change between each style in the middle of the combat with no restrictions.
+The major idea is that the player can use any sort of actions to create complex and dynamic combats, while each individual set of actions, which will depend on which **cuisine** the player is currently on, has simple attack modifiers and special actions, when they all are available the gameplay becomes more complex, as the player can change between each style in the middle of the combat with no restrictions.
