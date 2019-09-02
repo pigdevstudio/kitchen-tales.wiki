@@ -14,7 +14,7 @@ His attacks are based on butcher's cut, based on [Kirby Cutter/Sir Krible](https
 * Charge throw
 * Air Cut going straight to the ground
 
-![Kirby Cutter](https://media.giphy.com/media/1zSdVa301dSMw/giphy.gif)
+![Kirby Cutter](https://i.giphy.com/media/1zSdVa301dSMw/giphy.webp)
 
 ## Pepper Vulpiño :dog:  
 
