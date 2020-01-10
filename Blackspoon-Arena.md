@@ -29,3 +29,11 @@ At the beginning of each wave, a recipe is shown to the player, displaying the e
 | Carrot     	| 2        	| Sliced    	|
 
 The player must match the recipe to succeed in defeating the wave, otherwise, players fail the wave. Upon completion, Buccerino will unfold the story starting to go after the ones behind the First Cooking Crisis.
+
+***
+
+# Arcade Mode
+
+On Arcade the Blackspoon Arena turns into a score attack. Players can choose a character to play with and after selecting they have to fight against ever harder enemies' waves. There are no obligations to follow recipes whatsoever. Scores are saved to a high score table.
+
+This is a fun way to play as different characters and build up expertise with their techniques.
