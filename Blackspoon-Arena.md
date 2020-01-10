@@ -28,6 +28,8 @@ At the beginning of each wave, a recipe is shown to the player, displaying the e
 | Onion      	| 2        	| Diced     	|
 | Carrot     	| 2        	| Sliced    	|
 
+Different weapon attacks will trigger different preparation techniques. For instance, a Chef Knife can have 3 different attacks and each can trigger a different finishing that will tell how the ingredient was prepared, e.g. sliced, diced, minced...
+
 The player must match the recipe to succeed in defeating the wave, otherwise, players fail the wave. Upon completion, Buccerino will unfold the story starting to go after the ones behind the First Cooking Crisis.
 
 ***
